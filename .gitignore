@@ -1,0 +1,17 @@
+# Node Modules
+node_modules/*
+
+# VSCode
+.vscode/*
+.vscode-test/*
+.vscodeignore
+
+# Output
+out/*
+
+# VSIX files
+*.vsix
+
+# Quickstart
+vsc-extension-quickstart.md
+

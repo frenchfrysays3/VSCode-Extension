@@ -1,0 +1,52 @@
+{
+  "name": "cmakebuild",
+  "displayName": "CMake Build",
+  "publisher": "frenchfrysays",
+  "description": "This extensipn allows you to configure and build without the other unnessary args",
+  "version": "0.1.0",
+  "license": "GPL-3.0-or-later",
+  "repository": "",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": ["workspaceContains:/CMakeLists.txt"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cmakebuild.configure",
+        "title": "CMake: Configure without unnessecary arguments"
+      },
+      {
+        "command": "cmakebuild.build",
+        "title": "CMake: Build without unnessary arguments"
+      },
+      {
+        "command": "cmakebuild.restart",
+        "title": "CMake: Restart unnessecary argument extension"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.104.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@typescript-eslint/eslint-plugin": "^8.42.0",
+    "@typescript-eslint/parser": "^8.42.0",
+    "eslint": "^9.34.0",
+    "typescript": "^5.9.2",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
