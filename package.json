@@ -2,10 +2,10 @@
   "name": "cmakebuild",
   "displayName": "CMake Build",
   "publisher": "frenchfrysays",
-  "description": "This extensipn allows you to configure and build without the other unnessary args",
+  "description": "This extension allows you to configure and build without the other unnessary args",
   "version": "0.1.0",
+  "repository": "https://github.com/frenchfrysays3/VSCode-Extension.git",
   "license": "GPL-3.0-or-later",
-  "repository": "",
   "engines": {
     "vscode": "^1.104.0"
   },
